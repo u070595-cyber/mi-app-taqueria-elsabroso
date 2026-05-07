@@ -1,0 +1,6 @@
+{
+  "name": "Taquería El Sabroso",
+  "description": "Aplicación integral para gestión de taquería: menú digital, sistema de pedidos en tiempo real e inventario. Incluye roles de administrador y cliente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
